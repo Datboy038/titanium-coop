@@ -30,6 +30,9 @@ Free roam and the story missions are playable together. **This is a beta.**
 
 Full steps, controls, online setup and known issues are in `README_Titanium_Coop.txt` inside the zip.
 
+**Known issue (0.19.72):** a controller may not join while the online view (F5) is on. Hold Start / View
+to give out the controllers *before* pressing F5, or press F5 to switch the view off for a moment, join, and press F5 again.
+
 ## A note on antivirus warnings
 
 The mod changes the game's code in memory to add co-op, and the Remote Play starter launches
